@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Traderess - Day Trading Academy For Women</title>
+<meta name="description" content="A forex academy built for women who have never read a chart. Students in 100+ countries. Prop firm funded path included.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#0c0710;--bg-2:#140a17;--surface:#1c1220;--line:rgba(244,194,178,.12);
+--text:#f7ecea;--muted:#b09aa1;--rose:#d4788a;--rose-2:#e89aa6;--blush:#f4c2b2;--gold:#d9a66a;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.65;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(circle,rgba(212,120,138,.03) 1px,transparent 1px);background-size:28px 28px;pointer-events:none;z-index:0}
+body::after{content:'';position:fixed;top:-30%;left:50%;transform:translateX(-50%);width:80%;height:70%;background:radial-gradient(circle,rgba(212,120,138,.08) 0%,transparent 60%);pointer-events:none;z-index:0}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+nav{padding:28px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(12,7,16,.92);backdrop-filter:blur(14px);z-index:100}
+.nav-inner{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'Fraunces',serif;font-weight:600;font-size:24px;letter-spacing:-.02em}
+.logo span{background:linear-gradient(135deg,var(--rose) 0%,var(--blush) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-cta{padding:10px 22px;background:linear-gradient(135deg,var(--rose) 0%,var(--rose-2) 100%);color:#0c0710;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}
+section{padding:100px 0;position:relative}
+.eyebrow{display:inline-block;padding:6px 14px;background:rgba(212,120,138,.1);border:1px solid rgba(212,120,138,.3);border-radius:20px;font-size:12px;font-weight:600;color:var(--rose-2);letter-spacing:.2em;text-transform:uppercase;margin-bottom:24px}
+h1{font-family:'Fraunces',serif;font-size:clamp(42px,6vw,76px);font-weight:600;line-height:1.05;letter-spacing:-.02em;margin-bottom:24px}
+h1 em{font-style:italic;background:linear-gradient(135deg,var(--rose) 0%,var(--blush) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-family:'Fraunces',serif;font-size:clamp(32px,4vw,48px);font-weight:600;line-height:1.15;letter-spacing:-.01em;margin-bottom:20px}
+h3{font-size:22px;font-weight:700;margin-bottom:14px}
+p{color:var(--muted);font-size:17px;max-width:680px}
+.hero{padding-top:80px;text-align:center}
+.hero p{font-size:20px;margin:0 auto 40px;max-width:720px}
+.cta-primary{display:inline-block;padding:18px 38px;background:linear-gradient(135deg,var(--rose) 0%,var(--rose-2) 100%);color:#0c0710;text-decoration:none;border-radius:12px;font-weight:700;font-size:16px;box-shadow:0 10px 40px rgba(212,120,138,.3);transition:.2s}
+.cta-primary:hover{transform:translateY(-2px)}
+.vsl-box{max-width:900px;margin:60px auto;aspect-ratio:16/9;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center;position:relative}
+.vsl-box::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(212,120,138,.1) 0%,transparent 60%)}
+.vsl-box::after{content:'3 MIN PREVIEW';position:absolute;top:16px;right:16px;font-size:10px;letter-spacing:.2em;color:var(--rose-2);background:rgba(212,120,138,.1);padding:6px 10px;border-radius:12px;border:1px solid rgba(212,120,138,.25)}
+.play-btn{width:88px;height:88px;border-radius:50%;background:rgba(212,120,138,.15);border:2px solid var(--rose);display:flex;align-items:center;justify-content:center;z-index:1}
+.play-btn svg{width:32px;height:32px;fill:var(--rose-2);margin-left:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin:80px 0 0;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-num{font-family:'Fraunces',serif;font-size:42px;font-weight:600;background:linear-gradient(135deg,var(--rose) 0%,var(--blush) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.02em}
+.stat-label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;margin-top:6px}
+.problem-grid,.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
+.card{padding:36px;background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;transition:.3s}
+.card:hover{border-color:rgba(212,120,138,.4);transform:translateY(-4px)}
+.card-num{font-size:13px;color:var(--rose-2);font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px}
+.card h3{color:var(--text)}
+.card p{font-size:15px}
+.divider{height:1px;background:linear-gradient(90deg,transparent 0%,var(--line) 50%,transparent 100%)}
+.lead-capture{background:linear-gradient(135deg,rgba(212,120,138,.08) 0%,rgba(244,194,178,.04) 100%);border:1px solid rgba(212,120,138,.2);border-radius:24px;padding:70px 60px;text-align:center;margin:80px 0}
+.lead-capture h2{max-width:640px;margin:0 auto 20px}
+.form-row{display:flex;gap:12px;max-width:520px;margin:36px auto 0}
+.form-row input{flex:1;padding:18px 22px;background:var(--bg);border:1px solid var(--line);border-radius:12px;color:var(--text);font-size:15px;font-family:inherit}
+.form-row input:focus{outline:none;border-color:var(--rose)}
+.form-row button{padding:18px 32px;background:linear-gradient(135deg,var(--rose) 0%,var(--rose-2) 100%);color:#0c0710;border:none;border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.offer-box{background:linear-gradient(135deg,#140a17 0%,#1f121f 100%);border:1px solid rgba(212,120,138,.25);border-radius:24px;padding:60px;margin-top:40px}
+.offer-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.offer-price{font-family:'Fraunces',serif;font-size:52px;font-weight:600;background:linear-gradient(135deg,var(--rose) 0%,var(--blush) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.02em}
+.offer-price small{font-size:18px;color:var(--muted);font-weight:500;-webkit-text-fill-color:var(--muted);font-family:'Inter',sans-serif}
+.feature-list{list-style:none;margin-top:24px}
+.feature-list li{padding:12px 0;color:var(--text);display:flex;align-items:flex-start;gap:12px;font-size:15px}
+.feature-list li::before{content:'✓';color:var(--rose-2);font-weight:700;flex-shrink:0}
+.proof-quote{background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:20px;padding:40px;margin-top:40px}
+.proof-quote .quote{font-family:'Fraunces',serif;font-size:20px;line-height:1.5;color:var(--text);font-style:italic;margin-bottom:20px}
+.proof-quote .attribution{font-size:14px;color:var(--muted)}
+.proof-quote .attribution strong{color:var(--rose-2)}
+.faq-item{border-bottom:1px solid var(--line);padding:24px 0;cursor:pointer}
+.faq-q{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:18px;color:var(--text)}
+.faq-plus{width:24px;height:24px;position:relative;flex-shrink:0}
+.faq-plus::before,.faq-plus::after{content:'';position:absolute;background:var(--rose-2);top:50%;left:50%;transition:.3s}
+.faq-plus::before{width:14px;height:2px;transform:translate(-50%,-50%)}
+.faq-plus::after{width:2px;height:14px;transform:translate(-50%,-50%)}
+.faq-item.open .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-a{max-height:0;overflow:hidden;transition:.3s}
+.faq-item.open .faq-a{max-height:300px;padding-top:14px}
+.footer{padding:60px 0;border-top:1px solid var(--line);text-align:center}
+.footer p{margin:0 auto;font-size:14px}
+@media(max-width:768px){
+.problem-grid,.pillar-grid,.stats{grid-template-columns:1fr}
+.offer-grid{grid-template-columns:1fr}
+.lead-capture,.offer-box{padding:40px 24px}
+.form-row{flex-direction:column}
+section{padding:70px 0}
+.stats{gap:20px}
+}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+<nav>
+<div class="container nav-inner">
+<div class="logo">TRADER<span>ESS</span></div>
+<a href="#apply" class="nav-cta">Book A Call</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow reveal">DAY TRADING ACADEMY</div>
+<h1 class="reveal">Forex, <em>Finally</em> Taught The Way<br>It Should Have Been</h1>
+<p class="reveal">A day trading academy built for women who have never read a chart, and who do not want to risk their own money to learn. Students in over 100 countries.</p>
+<div class="vsl-box reveal">
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<a href="#apply" class="cta-primary reveal">Watch The Preview →</a>
+<div class="stats reveal">
+<div><div class="stat-num">21K</div><div class="stat-label">Women Following</div></div>
+<div><div class="stat-num">100+</div><div class="stat-label">Countries</div></div>
+<div><div class="stat-num">1%</div><div class="stat-label">Risk Per Trade</div></div>
+<div><div class="stat-num">90 min</div><div class="stat-label">Morning Window</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE PROBLEM</div>
+<h2 class="reveal">Most Forex Education Was Not<br>Made For You</h2>
+<p class="reveal" style="font-size:18px">It was made for a 28-year-old man who already trades, already has capital, and already speaks the jargon. If that is not you, this is why nothing has stuck.</p>
+<div class="problem-grid">
+<div class="card reveal"><div class="card-num">NO 01</div><h3>They Skip The Basics</h3><p>They assume you know what a pip is, what leverage does, and how to read a candle. The first week of most courses loses 70% of new women.</p></div>
+<div class="card reveal"><div class="card-num">NO 02</div><h3>They Push Your Own Money</h3><p>They have you funding live accounts before you have ever placed a winning demo trade. That is how most women lose $2K-$10K and quit.</p></div>
+<div class="card reveal"><div class="card-num">NO 03</div><h3>They Post Lamborghinis</h3><p>You are not joining forex for a rented car on Instagram. You are joining for a second income that nobody at work needs to know about.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">HOW I TEACH</div>
+<h2 class="reveal">Three Pillars, In Plain English</h2>
+<div class="pillar-grid">
+<div class="card reveal"><div class="card-num">PILLAR 1</div><h3>Chart Basics First</h3><p>Week one assumes you have never placed a trade. Support, resistance, candles, risk. Clean vocabulary, zero jargon dump.</p></div>
+<div class="card reveal"><div class="card-num">PILLAR 2</div><h3>Prop Firm Funded Path</h3><p>You never risk your savings. You pass a prop firm evaluation for a few hundred dollars and trade their six-figure capital. You keep 70-90% of the profit.</p></div>
+<div class="card reveal"><div class="card-num">PILLAR 3</div><h3>90-Minute Morning</h3><p>I trade one 90-minute window a day and close my laptop. No overnight stress. No full-time screen time. You learn the same rhythm.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="lead-capture reveal">
+<div class="eyebrow">FREE TRAINING</div>
+<h2>The 22-Minute Intro Class</h2>
+<p style="margin:0 auto">What a pip is. What a prop firm evaluation is. How I trade in 90 minutes a day. Built for women with zero trading experience. No upsell wall, no filler.</p>
+<form class="form-row" onsubmit="event.preventDefault();alert('Check your inbox - training sent.')">
+<input type="email" placeholder="Enter your email" required>
+<button type="submit">Get The Class →</button>
+</form>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="apply">
+<div class="container">
+<div class="eyebrow reveal">THE PROGRAM</div>
+<h2 class="reveal">Day Trading Academy</h2>
+<div class="offer-box reveal">
+<div class="offer-grid">
+<div>
+<div class="offer-price">By Application<small>&nbsp; · Payment plans available</small></div>
+<p style="margin-top:16px">8 weeks of structured curriculum, a private community that is 70% women, twice-monthly live calls with me, trade reviews, and a prop firm evaluation walkthrough with approved partners. Exact investment discussed on the enrollment call. Most students qualify for payment plans.</p>
+<ul class="feature-list">
+<li>8-week structured curriculum (plain English, no jargon dump)</li>
+<li>Private community, 70% women traders</li>
+<li>Twice-monthly live Q&A calls with me directly</li>
+<li>Trade review sessions on your real setups</li>
+<li>Prop firm evaluation playbook + partner discounts</li>
+<li>Lifetime access + future updates</li>
+<li>Payment plans for qualified applicants</li>
+</ul>
+</div>
+<div>
+<div class="proof-quote">
+<div class="quote">"I had already lost $4,000 trying to learn from YouTube before I joined. 6 weeks later I passed my first prop firm evaluation. I have not touched my own money since."</div>
+<div class="attribution"><strong>Ada</strong> - Academy student, Nigeria</div>
+</div>
+<a href="#" class="cta-primary" style="width:100%;text-align:center;margin-top:20px">Book A Call →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container" style="text-align:center;max-width:820px">
+<div class="eyebrow reveal">WHAT IT IS LIKE INSIDE</div>
+<h2 class="reveal">Quiet Money, Not Loud Lifestyle</h2>
+<p class="reveal" style="margin:20px auto 40px">I do not film in a Lamborghini. I do not run signal groups. I do not hype. I trade one clean setup a day, I teach what I see, and I stay out of the rest of your life. If that sounds like the version of forex you actually wanted, welcome.</p>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container" style="max-width:820px">
+<div class="eyebrow reveal">FAQ</div>
+<h2 class="reveal">Common Questions</h2>
+<div style="margin-top:40px">
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>I have never traded before. Is this for me?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Yes, that is exactly who I built it for. Week one assumes you have never opened a chart. Most students join with zero experience.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Do I need to use my own money?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>No. The main track is built around prop firm funded accounts. You pay a small evaluation fee (usually $100-$500), and if you pass, you trade the firm's capital and keep 70-90% of the profit. Your own savings stay untouched.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>How much time will it take?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>For the course: roughly 4-6 hours a week of lessons and practice for the first 8 weeks. For actual trading: 90 minutes most mornings once you are funded. Less if you want.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>How long until I make money?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Most students pass their first prop firm evaluation in 30-90 days. Profit comes shortly after that, but the exact timeline depends on discipline and how much time you can put in.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Can I pay monthly?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Yes, payment plans are available for qualified applicants. We discuss the structure on the enrollment call.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Who is this NOT for?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Women looking for signal groups, copy trading, or get-rich-quick forex. I teach a skill, not a shortcut. If you want someone to tell you when to click buy, this is not it.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="text-align:center">
+<div class="container">
+<h2 class="reveal">If This Is The First Forex Content<br>That Felt Like It Was Made For You</h2>
+<p class="reveal" style="margin:20px auto 40px">Book a 15-minute call. I will tell you if the academy is right for where you are.</p>
+<a href="#apply" class="cta-primary reveal">Book A Call →</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<p>© 2026 Traderess. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script>
+</body>
+</html>
